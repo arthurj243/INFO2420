@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Extreme Honeymoons</title>
+<!-- TemplateEndEditable -->
+<link href="print.css" rel="stylesheet" type="text/css" media="print">
+<link href="mystyles.css" rel="stylesheet" type="text/css" >
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+</head>
+<body onload="preloadImages()">
+<script type="text/javascript" src="../myscripts.js"></script>
+	<div id="container">
+		<header>
+			<img class="logoleft" src="../images/logo2.png" alt="EH logo">
+			<img class="bannerleft" src="../images/banner.png" alt="Banner for Extreme Honeymoons">
+			<nav>
+				<a href="../home.html">&nbsp; Home &nbsp;</a>
+				<a href="../AboutUs.html">&nbsp; About Us &nbsp;</a>
+				<a href="../Tributes.html">&nbsp; Tributes &nbsp;</a>
+				<a href="../Survey.html">&nbsp; Survey &nbsp;</a>
+				<a href="../Links.html">&nbsp; Favorites &nbsp;</a>
+			</nav>
+		</header>
+		<!-- TemplateBeginEditable name="PageContent" -->
+		<section>
+		  <article>
+		    <h1> Welcome to Extreme Honeymoons! <br>
+		      If you are just getting hitched, we can help make your honeymoon outrageous.
+		      Take a look at our Excursions and take the opportunity to complete our survey. </h1>
+		    <div id="thumbs"> <img src="../images/thumbnails/CoupleBike1Lg.jpg" alt="Couple on Bike" onMouseOver="swapImage(0);" /> <img src="../images/thumbnails/CoupleSnowBoardLg.jpg" alt="Couple on Snowboard" onMouseOver="swapImage(1);" /> <img src="../images/thumbnails/HeliSkiingLg.jpg" alt="Heli Skiing" onMouseOver="swapImage(2);" /> <img src="../images/thumbnails/SkiCoupleLg.jpg" alt="Skiing Couple" onMouseOver="swapImage(3);" /> </div>
+		    <div id="image"> <img id="theImage" src="../images/fullsize/CoupleBike1Lg2.jpg" alt="Couple on Bike" />
+		      <h2 id="bottomText">Couple on Bike</h2>
+	        </div>
+		    <br>
+		    <h2 class="floatleft"> I'm Brian Jones. My wife Kitty and I were just married last winter. We wanted a memorable honeymoon experience, and so we looked into the excursions offered
+		      by Extreme Honeymoons. <br>
+		      Something I always wanted to do was bow hunt. <a href="#">more &gt;</a> </h2>
+		    <img src="../images/Tributes/hunt2.jpg" alt="Cougar" class="floatright" width="250" height="188"> </article>
+	    </section>
+		<!-- TemplateEndEditable -->
+		<footer>
+			<div class="floatleft">
+				<a href="mailto:yourwebmaster@example.com">Email Webmaster</a>
+				<br>
+				<br>
+				"This web site has been created solely for educational purposes."
+			</div>
+		</footer>
+	</div>
+</body>
+</html>
